@@ -1,6 +1,6 @@
-# Ignore all assembly files for language statistics
-# *.s linguist-documentation=false linguist-vendored
-# *.S linguist-documentation=false linguist-vendored
-
-#*.s linguist-language=Verilog
-#*.s    linguist-language=Verilog
+# Language statistics for this repo are computed by github/linguist.
+#
+# RISC-V assembly sources (.s / .S) are Assembly, not Verilog.
+# The default mapping is stated explicitly so it cannot drift.
+*.s  linguist-language=Assembly
+*.S  linguist-language=Assembly
