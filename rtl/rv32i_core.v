@@ -484,6 +484,7 @@ wire [31:0] predict_target;
     .mem_wb_rd_addr(mem_wb_rd_addr),
     .mem_wb_reg_write(mem_wb_reg_write),
     .sel(mem_forward_sel)
+    
   );
 
   wire [31:0] ex_mem_actual_result = (ex_mem_mem_to_reg == 2'b01) ? filtered_data : ex_mem_alu_result;
