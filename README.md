@@ -32,9 +32,9 @@ The processor implements all 40 RV32I base instructions, dynamic branch predicti
 
 
 **GIF of 20x20 ASCII Conway's Game of Life running on the core on an FPGA:**
-
-<img width="372" height="210" alt="Adobe Express - 677475066-82e3cad4-d9f4-4d6c-8f3e-a465b03f5491" src="https://github.com/user-attachments/assets/db6ee53e-a812-4a3d-986b-b9dc772a6b5f" />
-
+<p align="center">
+<img width="744" height="420" alt="Adobe Express - 677475066-82e3cad4-d9f4-4d6c-8f3e-a465b03f5491" src="https://github.com/user-attachments/assets/db6ee53e-a812-4a3d-986b-b9dc772a6b5f" />
+</p>
 
 
 ---
